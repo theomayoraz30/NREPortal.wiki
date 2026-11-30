@@ -4,7 +4,7 @@ Cantonal portal for tracking **new renewable energies** (NRE): production, power
 
 ## Useful links
 
-| | |
+
 | Application (production) | https://nreportalprod-web-f8eqancnfqf2fsc4.norwayeast-01.azurewebsites.net/ |
 | API | https://nreportalprod-api-gbhjapdahcbag8ej.norwayeast-01.azurewebsites.net/api/ner/sources |
 | Board (backlog, roadmap, bugs) | https://github.com/users/theomayoraz30/projects/1 |
